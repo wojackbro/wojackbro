@@ -17,6 +17,6 @@ M.Sc. student in computer science (AI and complex networks) at the University of
 
 ## Contact
 
-[Scholar](https://scholar.google.com/citations?hl=en&user=9SFNxhMAAAAJ) · [ORCID](https://orcid.org/0009-0004-9532-8224) · [LinkedIn](https://www.linkedin.com/in/abidanick) · [Website](https://iabid.netlify.app) · abidhossain1080@gmail.com
+[Scholar](https://scholar.google.com/citations?user=Ag7jhGIAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0004-9532-8224) · [LinkedIn](https://www.linkedin.com/in/abidanick) · [Website](https://iabid.netlify.app) · [abidhossain@pec.it](mailto:abidhossain@pec.it)
 
 Mostly Python and PyTorch; also C++, Docker and Linux. Happy to talk about foundation model evaluation, synthetic data or geospatial ML. Email or open an issue.
